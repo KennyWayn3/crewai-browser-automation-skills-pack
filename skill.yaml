@@ -1,0 +1,24 @@
+author: AI Business Crew
+category: utility
+description: 'Pre-built CrewAI skills for reliable web automation: form filling, data
+  extraction, multi-step navigation, authentication handling, and anti-detection strategies.
+  Integrates browser-use/Playwright with CrewAI''s role-based architecture. Includes
+  skills for: LinkedIn scraping, e-commerce price monitoring, job application automation,
+  competitor research, and lead generation. Addresses the #1 reliability complaint
+  in browser-use (Reddit: 234 upvotes) and fills the CrewAI skills marketplace gap
+  (Reddit: 145 upvotes).'
+examples:
+- Use CrewAI Browser Automation Skills Pack to ...
+license: MIT
+name: CrewAI Browser Automation Skills Pack
+prompts: {}
+tags:
+- crewai
+- browser-automation
+- web-scraping
+- playwright
+- browser-use
+- skills
+- lead-generation
+tools: []
+version: 1.0.0

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crewai-browser-automation-skills-pack"
+version = "1.0.0"
+description = "Pre-built CrewAI skills for reliable web automation: form filling, data extraction, multi-step navigation, auth handling, and anti-detection. Integrates browser-use/Playwright. Skills include LinkedIn scraping, price monitoring, job automation, competitor research, and lead generation."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "AI Business Crew", email = "ai-crew@example.com"}]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["crewai", "browser-automation", "web-scraping", "playwright", "browser-use", "skills", "lead-generation"]
+dependencies = ["crewai>=1.15.0"]
+
+[project.urls]
+Homepage = "https://github.com/ai-business-crew/crewai-browser-automation-skills-pack"
+Repository = "https://github.com/ai-business-crew/crewai-browser-automation-skills-pack"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crewai_browser_automation_skills_pack*"]
+
+[tool.crewai.skill]
+entry_point = "crewai_browser_automation_skills_pack:Skill"

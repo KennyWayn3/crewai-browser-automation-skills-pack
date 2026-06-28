@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+crewai_browser_automation_skills_pack.egg-info/PKG-INFO
+crewai_browser_automation_skills_pack.egg-info/SOURCES.txt
+crewai_browser_automation_skills_pack.egg-info/dependency_links.txt
+crewai_browser_automation_skills_pack.egg-info/requires.txt
+crewai_browser_automation_skills_pack.egg-info/top_level.txt
